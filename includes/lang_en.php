@@ -1,0 +1,123 @@
+<?php
+return [
+    'dashboard' => 'Tasks',
+    'projects' => 'Projects',
+    'calendar' => 'Calendar',
+    'notes' => 'Notes',
+    'focus_mode' => 'Focus Mode',
+    'reports' => 'Reports',
+    'settings' => 'Settings',
+    'workspace' => 'WORKSPACE',
+    'productivity' => 'PRODUCTIVITY',
+    'board' => 'Task Board',
+    'logout' => 'Logout',
+    'pro_plan' => 'Pro Plan',
+
+    // Dashboard
+    'my_tasks' => 'My Tasks',
+    'subtitle_home' => 'What will you do today?',
+    'add_new' => 'Add New',
+    'filter_by' => 'Filter:',
+    'all' => 'All',
+    'pending' => 'Pending',
+    'completed' => 'Completed',
+    'total' => 'Total',
+    'delayed' => 'Overdue',
+    
+    // Table
+    'title' => 'Title',
+    'project' => 'Project',
+    'category' => 'Category',
+    'priority' => 'Priority',
+    'date' => 'Date',
+    'status' => 'Status',
+    'actions' => 'Actions',
+    'no_tasks' => 'No tasks found.',
+
+    // Settings
+    'profile_info' => 'Profile Information',
+    'appearance_language' => 'Appearance & Language',
+    'first_name' => 'First Name',
+    'last_name' => 'Last Name',
+    'theme' => 'Theme',
+    'language' => 'Language',
+    'email_readonly' => 'Email (Cannot be changed)',
+    'update' => 'Update',
+    'light_mode' => 'Light Mode ☀️',
+    'dark_mode' => 'Dark Mode 🌙',
+    'turkish' => 'Türkçe 🇹🇷',
+    'english' => 'English 🇺🇸',
+    'settings_saved' => 'Settings saved.',
+    'fill_all' => 'Please fill in all fields.',
+
+    // Board
+    'board_title' => 'Task Board',
+    'subtitle_board' => 'Manage your workflow visually.',
+    'new_task' => 'New Task',
+    'todo' => 'TO DO',
+    'in_progress' => 'IN PROGRESS',
+    'done' => 'DONE',
+    'edit_task' => 'Edit Task',
+    'save' => 'Save',
+    'no_project' => 'No Project',
+    'task_title_placeholder' => 'E.g. Submit the project',
+    'task_desc_placeholder' => 'Details about the task...',
+
+    // Projects
+    'subtitle_projects' => 'Organize your work into projects.',
+    'create_project' => 'New Project',
+    'project_created' => 'Project created!',
+    'project_error' => 'An error occurred.',
+    'task_count' => 'Task(s)',
+    'create_new_project' => 'Create New Project',
+    'project_name' => 'Project Name',
+    'description' => 'Description',
+    'color_tag' => 'Color Tag',
+    'create' => 'Create',
+    'cancel' => 'Cancel',
+
+    // Notes
+    'quick_notes' => 'Quick Notes',
+    'subtitle_notes' => 'Jot down your thoughts instantly.',
+    'add_note' => 'Add Note',
+    'type_note' => 'Type your note here...',
+    'are_you_sure_title' => 'Are you sure?',
+    'confirm_delete_text' => 'Are you sure you want to permanently delete this task? This action cannot be undone.',
+    'yes_delete' => 'Delete',
+    'delete_confirm' => 'Do you want to delete this note?',
+
+    // Focus
+    'subtitle_focus' => 'Focus on one task at a time.',
+    'select_task' => '🎯 Select a task...',
+    'start' => 'Start',
+    'continue' => 'Resume',
+    'pause' => 'Pause',
+    'reset' => 'Reset',
+    'short_break' => 'Short Break',
+    'long_break' => 'Long Break',
+    'pomodoro' => 'Pomodoro',
+    'time_up_title' => 'Time is up! Congrats. 🎉',
+    'time_up_msg' => 'Should we mark the selected task as completed?',
+    'time_up_simple' => 'Time is up! Great job. ☕ Time for a break.',
+    'task_completed' => 'Task completed! ✅',
+
+    // Calendar & Analytics
+    'overview' => 'Overview',
+    'total_tasks' => 'Total Tasks',
+    'total_desc' => 'All tasks created',
+    'success_rate' => 'Success Rate',
+    'rate_desc' => 'Completion percentage',
+    'charts_soon' => 'Detailed Charts Coming Soon',
+    'charts_desc' => 'This feature will be available in the next update.',
+    'mon' => 'Mon', 'tue' => 'Tue', 'wed' => 'Wed', 'thu' => 'Thu', 'fri' => 'Fri', 'sat' => 'Sat', 'sun' => 'Sun',
+
+    // Categories & Priorities
+    'personal' => 'Personal',
+    'work' => 'Work',
+    'study' => 'Study',
+    'health' => 'Health',
+    'high' => 'High',
+    'medium' => 'Medium',
+    'low' => 'Low'
+];
+?>

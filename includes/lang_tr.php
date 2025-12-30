@@ -1,0 +1,123 @@
+<?php
+return [
+    'dashboard' => 'Görevler',
+    'projects' => 'Projeler',
+    'calendar' => 'Takvim',
+    'notes' => 'Notlar',
+    'focus_mode' => 'Odak Modu',
+    'reports' => 'Raporlar',
+    'settings' => 'Ayarlar',
+    'workspace' => 'ÇALIŞMA ALANI',
+    'productivity' => 'VERİMLİLİK',
+    'board' => 'Görev Tahtası',
+    'logout' => 'Çıkış Yap',
+    'pro_plan' => 'Pro Plan',
+
+    // Dashboard
+    'my_tasks' => 'Görevlerim',
+    'subtitle_home' => 'Bugün neler yapacaksın?',
+    'add_new' => 'Yeni Ekle',
+    'filter_by' => 'Filtrele:',
+    'all' => 'Tümü',
+    'pending' => 'Bekleyen',
+    'completed' => 'Biten',
+    'total' => 'Toplam',
+    'delayed' => 'Geciken',
+    
+    // Table
+    'title' => 'Başlık',
+    'project' => 'Proje',
+    'category' => 'Kategori',
+    'priority' => 'Öncelik',
+    'date' => 'Tarih',
+    'status' => 'Durum',
+    'actions' => 'İşlemler',
+    'no_tasks' => 'Henüz görev yok.',
+
+    // Settings
+    'profile_info' => 'Profil Bilgileri',
+    'appearance_language' => 'Görünüm & Dil',
+    'first_name' => 'Ad',
+    'last_name' => 'Soyad',
+    'theme' => 'Tema',
+    'language' => 'Dil',
+    'email_readonly' => 'E-posta (Değiştirilemez)',
+    'update' => 'Güncelle',
+    'light_mode' => 'Aydınlık Mod ☀️',
+    'dark_mode' => 'Karanlık Mod 🌙',
+    'turkish' => 'Türkçe 🇹🇷',
+    'english' => 'English 🇺🇸',
+    'settings_saved' => 'Ayarlar kaydedildi.',
+    'fill_all' => 'Lütfen tüm alanları doldurun.',
+
+    // Board
+    'board_title' => 'Görev Tahtası',
+    'subtitle_board' => 'İşlerini pano üzerinde yönet.',
+    'new_task' => 'Yeni Görev',
+    'todo' => 'YAPILACAKLAR',
+    'in_progress' => 'SÜRÜYOR',
+    'done' => 'BİTTİ',
+    'edit_task' => 'Görevi Düzenle',
+    'save' => 'Kaydet',
+    'no_project' => 'Proje Yok',
+    'task_title_placeholder' => 'Örn: Projeyi teslim et',
+    'task_desc_placeholder' => 'Görev hakkında detaylar...',
+
+    // Projects
+    'subtitle_projects' => 'İşlerini projelere ayırarak yönet.',
+    'create_project' => 'Yeni Proje',
+    'project_created' => 'Proje oluşturuldu!',
+    'project_error' => 'Hata oluştu.',
+    'task_count' => 'Görev',
+    'create_new_project' => 'Yeni Proje Oluştur',
+    'project_name' => 'Proje Adı',
+    'description' => 'Açıklama',
+    'color_tag' => 'Renk Etiketi',
+    'create' => 'Oluştur',
+    'cancel' => 'İptal',
+
+    // Notes
+    'quick_notes' => 'Hızlı Notlar',
+    'subtitle_notes' => 'Aklına gelenleri hemen yapıştır.',
+    'add_note' => 'Not Ekle',
+    'type_note' => 'Notunu buraya yaz...',
+    'are_you_sure_title' => 'Emin misin?',
+    'confirm_delete_text' => 'Bu görevi kalıcı olarak silmek istediğine emin misin? Bu işlem geri alınamaz.',
+    'yes_delete' => 'Sil',
+    'delete_confirm' => 'Bu notu silmek istiyor musun?',
+
+    // Focus
+    'subtitle_focus' => 'Tek bir göreve odaklan ve bitir.',
+    'select_task' => '🎯 Bir görev seç...',
+    'start' => 'Başlat',
+    'continue' => 'Devam Et',
+    'pause' => 'Duraklat',
+    'reset' => 'Sıfırla',
+    'short_break' => 'Kısa Mola',
+    'long_break' => 'Uzun Mola',
+    'pomodoro' => 'Pomodoro',
+    'time_up_title' => 'Süre doldu! Tebrikler. 🎉',
+    'time_up_msg' => 'Seçili görevi tamamlandı olarak işaretleyelim mi?',
+    'time_up_simple' => 'Süre doldu! Harika iş çıkardın. ☕ Mola zamanı.',
+    'task_completed' => 'Görev tamamlandı! ✅',
+
+    // Calendar & Analytics
+    'overview' => 'Genel Bakış',
+    'total_tasks' => 'Toplam Görev',
+    'total_desc' => 'Oluşturulan tüm görevler',
+    'success_rate' => 'Başarı Oranı',
+    'rate_desc' => 'Tamamlama yüzdesi',
+    'charts_soon' => 'Detaylı Grafikler Yakında',
+    'charts_desc' => 'Bu özellik bir sonraki güncellemede eklenecek.',
+    'mon' => 'Pzt', 'tue' => 'Sal', 'wed' => 'Çar', 'thu' => 'Per', 'fri' => 'Cum', 'sat' => 'Cmt', 'sun' => 'Paz',
+
+    // Categories & Priorities
+    'personal' => 'Kişisel',
+    'work' => 'İş',
+    'study' => 'Eğitim',
+    'health' => 'Sağlık',
+    'high' => 'Yüksek',
+    'medium' => 'Orta',
+    'low' => 'Düşük'
+];
+?>
